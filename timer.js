@@ -109,8 +109,6 @@ function render() {
     });
   }
 
-  console.log('');
-  console.log(dim('  [q] quit'));
 }
 
 // --- Notification bell ---
